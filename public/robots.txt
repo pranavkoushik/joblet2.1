@@ -1,0 +1,3 @@
+getUser-agent: *
+Allow: /
+Sitemap: https://joblet.ai/sitemap.xml

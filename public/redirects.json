@@ -1,0 +1,12 @@
+[
+  {
+    "source": "https://joblet.ai",
+    "status": "302",
+    "target": "https://www.joblet.ai"
+  },
+  {
+    "source": "/<*>",
+    "status": "404-200",
+    "target": "/index.html"
+  }
+]

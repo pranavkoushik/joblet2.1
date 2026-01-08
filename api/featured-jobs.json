@@ -1,0 +1,170 @@
+{
+  "lastUpdated": "2026-01-05T13:29:33.032Z",
+  "count": 20,
+  "totalJobsScanned": 50000,
+  "totalCompanies": 16,
+  "jobIds": [
+    "15019-en_US-expVer-3",
+    "WHSEM001368-expVer-9",
+    "29500903-expVer-3",
+    "25295",
+    "25126-expVer-181",
+    "25201-expVer-2",
+    "118014-expVer-20",
+    "6-expVer-22652",
+    "97e8c1bc-d97a-4dfd-a370-13ef5ed2600b",
+    "35475-expVer-7",
+    "139-expVer-32-expVer-616",
+    "2025-66051-expVer-4",
+    "1276285354_0-expVer-71",
+    "r-1087330-expVer-8",
+    "R-509431-expVer-27",
+    "81516-expVer-6-expVer-312",
+    "151-expVer-1-expVer-12562",
+    "2025-66051-expVer-17",
+    "6-expVer-22516",
+    "118014-expVer-18"
+  ],
+  "jobs": [
+    {
+      "id": "15019-en_US-expVer-3",
+      "title": "Maintenance Mechanic",
+      "company": "Amrize",
+      "industry": "Manufacturing & production",
+      "location": "Washington Grove, Maryland, United States"
+    },
+    {
+      "id": "WHSEM001368-expVer-9",
+      "title": "Maintenance Technician",
+      "company": "Ashley Global Retail, LLC",
+      "industry": "AI",
+      "location": "Guadalupe, Arizona, United States"
+    },
+    {
+      "id": "29500903-expVer-3",
+      "title": "Occupational Therapist, Outpatient – Full time",
+      "company": "Christus Health",
+      "industry": "Healthcare",
+      "location": "Bevil Oaks, Texas, United States"
+    },
+    {
+      "id": "25295",
+      "title": "Cleaner - Maternity Cover (4 month FTC)",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "London, United Kingdom"
+    },
+    {
+      "id": "25126-expVer-181",
+      "title": "Governance Manager (Academic Boards & Committees)",
+      "company": "Gedu Global",
+      "industry": "Education",
+      "location": "Thorpe, England, United Kingdom"
+    },
+    {
+      "id": "25201-expVer-2",
+      "title": "Microsoft Systems Specialist",
+      "company": "Gedu Services",
+      "industry": "Education",
+      "location": "Ghāziābād, Uttar Pradesh, India"
+    },
+    {
+      "id": "118014-expVer-20",
+      "title": "Strategic Growth Account Manager-Thermal Solutions (Asphalt)",
+      "company": "Kornferry Honeywell",
+      "industry": "Consulting",
+      "location": "Aldine, Texas, United States"
+    },
+    {
+      "id": "6-expVer-22652",
+      "title": "Online Research Participants (Pay up to $3,000/study)",
+      "company": "Maxion Research",
+      "industry": "Others",
+      "location": "Salina, Kansas, United States"
+    },
+    {
+      "id": "97e8c1bc-d97a-4dfd-a370-13ef5ed2600b",
+      "title": "Minneapolis MN - W2 Courier",
+      "company": "Medzoomer",
+      "industry": "Supply chain",
+      "location": "Minneapolis, MN, US"
+    },
+    {
+      "id": "35475-expVer-7",
+      "title": "Registered Respiratory Therapist - 48 Hours, Nights",
+      "company": "MetroHealth",
+      "industry": "Healthcare",
+      "location": "Bratenahl, Ohio, United States"
+    },
+    {
+      "id": "139-expVer-32-expVer-616",
+      "title": "Finance Technician",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "Tucson, Arizona, United States"
+    },
+    {
+      "id": "2025-66051-expVer-4",
+      "title": "Wireless Retail Sales Associate",
+      "company": "SPECTRUM",
+      "industry": "IT services",
+      "location": "Desert Hot Springs, California, United States"
+    },
+    {
+      "id": "1276285354_0-expVer-71",
+      "title": "Tunnel Laborer - Manchester, NH",
+      "company": "Skillit",
+      "industry": "Infrastructure",
+      "location": "Quinebaug, Connecticut, United States"
+    },
+    {
+      "id": "r-1087330-expVer-8",
+      "title": "Customer Sales and Service Representative - Verizon",
+      "company": "Verizon",
+      "industry": "IT services",
+      "location": "Dighton, Massachusetts, United States"
+    },
+    {
+      "id": "R-509431-expVer-27",
+      "title": "Branch Manager Waupun",
+      "company": "WELLS FARGO BANK",
+      "industry": "Others",
+      "location": "Fairwater, Wisconsin, United States"
+    },
+    {
+      "id": "81516-expVer-6-expVer-312",
+      "title": "Registered Nurse - YNHH",
+      "company": "Yale New Haven Health",
+      "industry": "Healthcare",
+      "location": "Trumbull, Connecticut, United States"
+    },
+    {
+      "id": "151-expVer-1-expVer-12562",
+      "title": "Store Manager",
+      "company": "Outlier AI",
+      "industry": "Others",
+      "location": "Windsor, Ontario, Canada"
+    },
+    {
+      "id": "2025-66051-expVer-17",
+      "title": "Retail Sales Consultant",
+      "company": "SPECTRUM",
+      "industry": "IT services",
+      "location": "Joshua Tree, California, United States"
+    },
+    {
+      "id": "6-expVer-22516",
+      "title": "Online Research Participants (Pay up to $3,000/study)",
+      "company": "Maxion Research",
+      "industry": "Others",
+      "location": "Middle Valley, Tennessee, United States"
+    },
+    {
+      "id": "118014-expVer-18",
+      "title": "Strategic Growth Account Manager-Thermal Solutions (Asphalt)",
+      "company": "Kornferry Honeywell",
+      "industry": "Consulting",
+      "location": "Channelview, Texas, United States"
+    }
+  ]
+}
